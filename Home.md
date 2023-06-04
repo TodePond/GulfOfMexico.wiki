@@ -1,3 +1,3 @@
-Welcome to the DreamBerd wiki!
+The DreamBerd wiki is still under construction.
 
-DreamBerd is a perfect programming language.
+In the mean-time, please check out the [examples](https://github.com/TodePond/DreamBerd/blob/main/res/res/Examples.md). 
